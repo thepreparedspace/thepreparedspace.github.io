@@ -193,6 +193,20 @@ footer{padding:48px 5vw;background:var(--ink);display:flex;align-items:center;ju
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;}
 }
+.mat-head{font-family:var(--display);font-weight:500;font-size:1.2rem;color:var(--ink);margin:0 0 10px}
+.mat-index{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.mat-index a{padding:8px 18px;border:1px solid var(--leaf);border-radius:99px;color:var(--root);text-decoration:none;font-size:.85rem;font-weight:500}
+.mat-index a:hover{background:var(--morning)}
+#sound-pond,#readers,#sound-trails{scroll-margin-top:100px}
+#sound-trails{grid-template-columns:auto 1fr}
+.books{list-style:none;margin:14px 0 0;padding:0}
+.books li{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:14px 0;border-top:1px solid var(--border)}
+.bk-name{font-family:var(--display);font-size:1.15rem;color:var(--ink)}
+.bk-links{display:flex;gap:18px;align-items:center}
+.bk-links a{text-decoration:none;color:var(--ground);font-weight:600;font-size:.85rem}
+@media(max-width:700px){#sound-trails{grid-template-columns:1fr}}
+.more summary{cursor:pointer;color:var(--ground);font-size:.84rem;font-weight:600;margin:6px 0}
+.more p{margin:0 0 8px}
 </style>
 </head>
 <body>
@@ -345,20 +359,22 @@ footer{padding:48px 5vw;background:var(--ink);display:flex;align-items:center;ju
   <div class="tools-inner">
     <p class="section-eyebrow reveal">The prepared materials</p>
     <h2 class="section-title reveal" style="text-align:left;">Prepared materials for<br>the <em>explosion into reading.</em></h2>
+    <h3 class="mat-head">Choose a material</h3>
+    <div class="mat-index"><a href="#sound-pond">Sound Pond</a><a href="#readers">Readers</a><a href="#sound-trails">Sound Trails</a></div>
     <div class="tools-list">
 
-      <div class="tool-row current reveal">
+      <div class="tool-row reveal" id="sound-pond">
         <span class="tool-num" aria-hidden="true">✦</span>
         <div class="tool-info">
           <p class="tool-plane" style="color:var(--ground);">Plane 1 exit · Children's House → Elementary threshold</p>
           <p class="tool-name">Sound Pond</p>
-          <p class="tool-desc">100% decodable sentences, of any length. Word-by-word read-aloud. Self-paced progression. No rewards, no timers — the child reads independently, with the guide present in the room.</p>
-          <p style="font-size:0.78rem;color:var(--earth);background:var(--plane-1);border-radius:8px;padding:8px 12px;margin-top:10px;line-height:1.5;">When a child has discovered all 26 letters of the alphabet — their shapes and their sounds — something extraordinary becomes possible. They can read. Not just familiar words, not just short ones, but any word whose sounds they already know. Sound Pond is built for this moment. Every sentence is fully decodable, so the child can step into reading freely, confidently, and at their own pace — with no word length standing in their way.</p>
+          <p class="tool-desc">Fully decodable sentences, read at the child’s own pace.</p>
+          <details class="more"><summary>Read more</summary><p class="tool-desc">100% decodable sentences, of any length. Word-by-word read-aloud. Self-paced progression. No rewards, no timers — the child reads independently, with the guide present in the room.</p><p class="tool-desc">When a child has discovered all 26 letters of the alphabet — their shapes and their sounds — something extraordinary becomes possible. They can read. Not just familiar words, not just short ones, but any word whose sounds they already know. Sound Pond is built for this moment. Every sentence is fully decodable, so the child can step into reading freely, confidently, and at their own pace — with no word length standing in their way.</p></details>
         </div>
         <a href="https://thepreparedspace.github.io/sound-pond" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
       </div>
 
-      <details class="level reveal">
+      <details class="level reveal" id="readers">
         <summary>
           <span class="tool-num">3</span>
           <span class="level-head">
@@ -463,26 +479,17 @@ footer{padding:48px 5vw;background:var(--ink);display:flex;align-items:center;ju
         </div>
       </details>
 
-      <div class="tool-row reveal">
+      <div class="tool-row reveal" id="sound-trails">
         <span class="tool-num" aria-hidden="true">✦</span>
         <div class="tool-info">
-          <p class="tool-plane" style="color:var(--ground);">Stories and rhymes · Book 1 · Level 3, Wave 1</p>
           <p class="tool-name">Sound Trails</p>
-          <p class="tool-desc">Decodable stories and rhymes, one new sound at a time. Book 1 introduces sh with five stories and five rhymes, each one fully decodable, with the new sound shown in red. The child taps any word to hear it, hears each sentence read aloud with every word highlighted, and can switch between print and cursive. A short parent guide and a detailed adult guide sit alongside. Self-paced.</p>
-          <p class="tool-desc" style="margin-top:8px"><a href="https://thepreparedspace.github.io/sound-trails/sh-stories-and-rhymes.pdf" download style="color:var(--ground);font-weight:600">↓ Download the printable book (PDF)</a></p>
+          <p class="tool-desc">Stories and rhymes that bring one new sound at a time.</p>
+          <details class="more"><summary>Read more</summary><p class="tool-desc">Tap any word to hear it. Each book has a parent guide and an adult guide.</p></details>
+          <ol class="books">
+            <li><span class="bk-name"><b>sh</b> stories and rhymes</span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/sound-trails/" aria-label="Read the sh book">▶ Read</a><a href="https://thepreparedspace.github.io/sound-trails/sh-stories-and-rhymes.pdf" download aria-label="Download the sh book as a PDF">↓ PDF</a></span></li>
+            <li><span class="bk-name"><b>ch</b> stories and rhymes</span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/sound-trails/ch.html" aria-label="Read the ch book">▶ Read</a><a href="https://thepreparedspace.github.io/sound-trails/ch-stories-and-rhymes.pdf" download aria-label="Download the ch book as a PDF">↓ PDF</a></span></li>
+          </ol>
         </div>
-        <a href="https://thepreparedspace.github.io/sound-trails/" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
-      </div>
-
-      <div class="tool-row reveal">
-        <span class="tool-num" aria-hidden="true">✦</span>
-        <div class="tool-info">
-          <p class="tool-plane" style="color:var(--ground);">Stories and rhymes · Book 2 · Level 3, Wave 1</p>
-          <p class="tool-name">Sound Trails</p>
-          <p class="tool-desc">Book 2 introduces ch with five stories and five rhymes, with the new sound shown in red. The child taps any word to hear it, hears sentences read aloud, and can switch between print and cursive. A parent guide and an adult guide sit alongside. Self-paced.</p>
-          <p class="tool-desc" style="margin-top:8px"><a href="https://thepreparedspace.github.io/sound-trails/ch-stories-and-rhymes.pdf" download style="color:var(--ground);font-weight:600">↓ Download the printable book (PDF)</a></p>
-        </div>
-        <a href="https://thepreparedspace.github.io/sound-trails/ch.html" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
       </div>
 
 </div>
