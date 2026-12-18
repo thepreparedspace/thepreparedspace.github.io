@@ -198,13 +198,17 @@ footer{padding:48px 5vw;background:var(--ink);display:flex;align-items:center;ju
 .mat-index a{padding:8px 18px;border:1px solid var(--leaf);border-radius:99px;color:var(--root);text-decoration:none;font-size:.85rem;font-weight:500}
 .mat-index a:hover{background:var(--morning)}
 #sound-pond,#readers,#sound-trails{scroll-margin-top:100px}
-#sound-trails{grid-template-columns:auto 1fr}
+#sound-trails,#readers{grid-template-columns:auto 1fr}
+.lv-head{font-family:var(--display);font-weight:500;font-size:1.2rem;color:var(--ink);margin:22px 0 2px}
+.lv-list{font-size:.9rem;font-weight:600;color:var(--ground);margin:0 0 4px}
+.lv-note{font-size:.86rem;color:var(--ink-mute);line-height:1.55;margin:0 0 6px}
+.bk-name small{display:block;font-family:var(--body,inherit);font-size:.78rem;color:var(--ink-mute);margin-top:2px}
 .books{list-style:none;margin:14px 0 0;padding:0}
 .books li{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:14px 0;border-top:1px solid var(--border)}
 .bk-name{font-family:var(--display);font-size:1.15rem;color:var(--ink)}
 .bk-links{display:flex;gap:18px;align-items:center}
 .bk-links a{text-decoration:none;color:var(--ground);font-weight:600;font-size:.85rem}
-@media(max-width:700px){#sound-trails{grid-template-columns:1fr}}
+@media(max-width:700px){#sound-trails,#readers{grid-template-columns:1fr}}
 .more summary{cursor:pointer;color:var(--ground);font-size:.84rem;font-weight:600;margin:6px 0}
 .more p{margin:0 0 8px}
 </style>
@@ -374,110 +378,38 @@ footer{padding:48px 5vw;background:var(--ink);display:flex;align-items:center;ju
         <a href="https://thepreparedspace.github.io/sound-pond" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
       </div>
 
-      <details class="level reveal" id="readers">
-        <summary>
-          <span class="tool-num">3</span>
-          <span class="level-head">
-            <span class="tool-plane" style="color:var(--ground);">Level 3 · 4 readers</span>
-            <span class="tool-name">Phonograms</span>
-            <span class="level-list">Digraphs  ·  Silent e  ·  Nasal endings  ·  The oo sound</span>
-          </span>
-          <span class="level-toggle" aria-hidden="true"></span>
-        </summary>
-        <div class="level-body">
-          <div class="reader-item">
-            <div>
-              <p class="tool-name">Digraphs</p>
-              <p class="tool-desc">Covers the three key digraphs — sh, ch, and th — with full word sets for each. The child taps each letter or digraph to hear its sound, building phonetic awareness of two letters that work together as one sound.</p>
-            </div>
-            <a href="https://thepreparedspace.github.io/readers/digraphs-reader.html" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
-          </div>
-          <div class="reader-item">
-            <div>
-              <p class="tool-name">Silent e</p>
-              <p class="tool-desc">Covers the four silent e families — a_e, i_e, o_e, and u_e — with fully decodable word sets for each. The vowel and silent e are shown in red, the consonant between them in black. Tap any letter to hear its recorded sound. Includes a guide settings panel with notes on phonetic integrity and how to present the work.</p>
-            </div>
-            <a href="https://thepreparedspace.github.io/readers/silent-e-reader.html" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
-          </div>
-          <div class="reader-item">
-            <div>
-              <p class="tool-name">Nasal endings</p>
-              <p class="tool-desc">Introduces the ng sound, as in sing, and the nk ending, as in pink — patterns that appear frequently in decodable words and prepare the child for a wider range of reading material. Recorded letter sounds, whole word read-aloud, self-paced.</p>
-            </div>
-            <a href="https://thepreparedspace.github.io/readers/nasal-endings-reader.html" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
-          </div>
-          <div class="reader-item">
-            <div>
-              <p class="tool-name">The oo sound</p>
-              <p class="tool-desc">Introduces the "oo" vowel pair in both its sounds — long oo as in moon, short oo as in look. Each letter sound is recorded by a Montessori-trained adult. The child taps each letter to hear its sound, then hears the whole word read aloud. Fully decodable. Self-paced.</p>
-            </div>
-            <a href="https://thepreparedspace.github.io/readers/oo-reader.html" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
-          </div>
+      <div class="tool-row reveal" id="readers">
+        <span class="tool-num" aria-hidden="true">✦</span>
+        <div class="tool-info">
+          <p class="tool-name">Readers</p>
+          <p class="tool-desc">Short decodable readers for each new sound pattern, grouped by level.</p>
+          <details class="more"><summary>Read more</summary><p class="tool-desc">Every reader is fully decodable and self-paced. Tap any letter to hear its sound.</p><p class="tool-desc"><b>Digraphs.</b> Two letters come together to make one sound: sh, ch and th. The child taps to hear each one.</p><p class="tool-desc"><b>Silent e.</b> A silent e at the end of a word changes the vowel’s sound. The vowel and the silent e are shown in red.</p><p class="tool-desc"><b>Nasal endings.</b> The ng sound as in sing, and the nk ending as in pink.</p><p class="tool-desc"><b>The oo sound.</b> The oo letter pair in its two sounds: long as in moon, short as in look.</p><p class="tool-desc"><b>ff, ll, ss, zz.</b> Short words that end in a doubled letter. The child discovers that the doubled ending makes one sound.</p><p class="tool-desc"><b>c, k, ck.</b> The /k/ sound written three ways: c, k and the ck ending.</p><p class="tool-desc"><b>ee.</b> The long e sound written as ee.</p><p class="tool-desc"><b>n, kn.</b> The /n/ sound written as n and as kn.</p><p class="tool-desc"><b>r, wr.</b> The /r/ sound written as r and as wr.</p></details>
+          <h4 class="lv-head">Level 3 · Phonograms</h4>
+          <p class="lv-list">sh, ch, th · a_e, i_e, o_e, u_e · ng, nk · oo</p>
+          <p class="lv-note">So far, one letter makes one sound. Here, two or more letters come together to make one sound. These are called phonograms.</p>
+          <ol class="books">
+            <li><span class="bk-name">Digraphs<small>sh · ch · th</small></span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/readers/digraphs-reader.html" aria-label="Read the Digraphs reader">▶ Read</a></span></li>
+            <li><span class="bk-name">Silent e<small>a_e · i_e · o_e · u_e</small></span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/readers/silent-e-reader.html" aria-label="Read the Silent e reader">▶ Read</a></span></li>
+            <li><span class="bk-name">Nasal endings<small>ng · nk</small></span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/readers/nasal-endings-reader.html" aria-label="Read the Nasal endings reader">▶ Read</a></span></li>
+            <li><span class="bk-name">The oo sound<small>oo</small></span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/readers/oo-reader.html" aria-label="Read the The oo sound reader">▶ Read</a></span></li>
+          </ol>
+          <h4 class="lv-head">Level 5 · Double terminal consonants</h4>
+          <p class="lv-list">ff, ll, ss, zz</p>
+          <p class="lv-note">Some short words end in a doubled letter, like puff, hill and buzz. The two letters still make just one sound.</p>
+          <ol class="books">
+            <li><span class="bk-name">ff, ll, ss, zz<small>puff · hill · buzz</small></span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/readers/double-letters-reader.html" aria-label="Read the ff, ll, ss, zz reader">▶ Read</a></span></li>
+          </ol>
+          <h4 class="lv-head">Level 7 · Homophones: same sound, different symbols</h4>
+          <p class="lv-list">c, k, ck · ee · n, kn · r, wr</p>
+          <p class="lv-note">One sound can be written in more than one way. Here the child meets the same sound spelled with different letters.</p>
+          <ol class="books">
+            <li><span class="bk-name">c, k, ck<small>cat · crab</small></span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/readers/ck-reader.html" aria-label="Read the c, k, ck reader">▶ Read</a></span></li>
+            <li><span class="bk-name">ee<small>bee · tree · seed</small></span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/readers/ee-reader.html" aria-label="Read the ee reader">▶ Read</a></span></li>
+            <li><span class="bk-name">n, kn<small>net · knee · knot</small></span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/readers/kn-reader.html" aria-label="Read the n, kn reader">▶ Read</a></span></li>
+            <li><span class="bk-name">r, wr<small>rat · rock · wreck</small></span><span class="bk-links"><a class="tool-tag tag-built" href="https://thepreparedspace.github.io/readers/wr-reader.html" aria-label="Read the r, wr reader">▶ Read</a></span></li>
+          </ol>
         </div>
-      </details>
-
-      <details class="level reveal">
-        <summary>
-          <span class="tool-num">5</span>
-          <span class="level-head">
-            <span class="tool-plane" style="color:var(--ground);">Level 5 · 1 reader</span>
-            <span class="tool-name">Double terminal consonants</span>
-            <span class="level-list">ff, ll, ss, zz</span>
-          </span>
-          <span class="level-toggle" aria-hidden="true"></span>
-        </summary>
-        <div class="level-body">
-          <div class="reader-item">
-            <div>
-              <p class="tool-name">ff, ll, ss, zz</p>
-              <p class="tool-desc">Short words that end in ff, ll, ss or zz, as in puff, hill and buzz. The child already knows each single sound, and discovers that the doubled ending still makes that one sound. The doubled ending is shown in red. Fully decodable. Self-paced.</p>
-            </div>
-            <a href="https://thepreparedspace.github.io/readers/double-letters-reader.html" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
-          </div>
-        </div>
-      </details>
-
-      <details class="level reveal">
-        <summary>
-          <span class="tool-num">7</span>
-          <span class="level-head">
-            <span class="tool-plane" style="color:var(--ground);">Level 7 · 4 readers</span>
-            <span class="tool-name">Homophones: same sound, different symbols</span>
-            <span class="level-list">c, k, ck  ·  ee  ·  n, kn  ·  r, wr</span>
-          </span>
-          <span class="level-toggle" aria-hidden="true"></span>
-        </summary>
-        <div class="level-body">
-          <div class="reader-item">
-            <div>
-              <p class="tool-name">c, k, ck</p>
-              <p class="tool-desc">Same sound, different symbols. The /k/ sound written three ways, as in cat, crab and the ck ending. Each section opens with the plain sound, and in every word the letters spelling /k/ are shown in red. A final set joins ck with sh, ch or th, which the child already knows. Fully decodable. Self-paced.</p>
-            </div>
-            <a href="https://thepreparedspace.github.io/readers/ck-reader.html" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
-          </div>
-          <div class="reader-item">
-            <div>
-              <p class="tool-name">ee</p>
-              <p class="tool-desc">Same sound, different symbols. The long e the child met in these is written here as ee, as in bee, tree and seed. Where a word also holds a sound the child already knows, as in sheep and cheek, that part is shown on its own. Tap any letter to hear its recorded sound, then hear the whole word read aloud. Fully decodable. Self-paced.</p>
-            </div>
-            <a href="https://thepreparedspace.github.io/readers/ee-reader.html" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
-          </div>
-          <div class="reader-item">
-            <div>
-              <p class="tool-name">n, kn</p>
-              <p class="tool-desc">Same sound, different symbols. The /n/ sound written as n and as kn, as in net and knee, nut and knot. Each section opens with the plain sound, and the letters spelling /n/ are shown in red. Fully decodable. Self-paced.</p>
-            </div>
-            <a href="https://thepreparedspace.github.io/readers/kn-reader.html" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
-          </div>
-          <div class="reader-item">
-            <div>
-              <p class="tool-name">r, wr</p>
-              <p class="tool-desc">Same sound, different symbols. The /r/ sound written as r and as wr, as in rat, rock and wreck. Each section opens with the plain sound, and the letters spelling /r/ are shown in red. Fully decodable. Self-paced.</p>
-            </div>
-            <a href="https://thepreparedspace.github.io/readers/wr-reader.html" class="tool-tag tag-built" style="text-decoration:none;">▶ Try it now</a>
-          </div>
-        </div>
-      </details>
+      </div>
 
       <div class="tool-row reveal" id="sound-trails">
         <span class="tool-num" aria-hidden="true">✦</span>
